@@ -78,7 +78,7 @@ TextualIndenter.pythonPatterns
 
 ## Contributing and Collaboration
 
-I would love to hear from you! Issues or pull requests work great. Both a [Matrix space][matrix] and [Discord][discord] are available for live help, but I have a strong bias towards answering in the form of documentation. You can also find me on [the web](https://www.massicotte.org).
+I would love to hear from you! Issues or pull requests work great.
 
 I prefer collaboration, and would love to find ways to work together if you have a similar project.
 

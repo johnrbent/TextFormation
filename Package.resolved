@@ -1,13 +1,13 @@
 {
-  "originHash" : "6db2df95ea221ad9a8e9bd050e1e61aaec0c47212e3e3a38322272f0bbe57b20",
+  "originHash" : "cdd312beb82cfae651ca0228552021bd4a93a048f2e6afaa3c5b9ed582418f4e",
   "pins" : [
     {
       "identity" : "rearrange",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ChimeHQ/Rearrange",
+      "location" : "https://github.com/johnrbent/Rearrange",
       "state" : {
-        "revision" : "66a819f867bd61b07f97778f96265b421e81226b",
-        "version" : "2.1.0"
+        "revision" : "4de8be41dba304192e87dc0a11e0aa39e72aa2e8",
+        "version" : "2.1.1"
       }
     }
   ],

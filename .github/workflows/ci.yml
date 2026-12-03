@@ -24,6 +24,7 @@ jobs:
     env:
       DEVELOPER_DIR: /Applications/Xcode_26.4.app
     strategy:
+      fail-fast: false
       matrix:
         destination:
           - "platform=macOS"
@@ -34,6 +35,9 @@ jobs:
           - "platform=visionOS Simulator,name=Apple Vision Pro"
     steps:
       - uses: actions/checkout@v6
+      - name: List simulator runtimes and devices
+        if: "!startsWith(matrix.destination, 'platform=macOS')"
+        run: xcrun simctl list runtimes && xcrun simctl list devices available
       - name: Test platform ${{ matrix.destination }}
         run: set -o pipefail && xcodebuild -scheme TextFormation -destination "${{ matrix.destination }}" test | xcbeautify
 

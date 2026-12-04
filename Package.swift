@@ -14,7 +14,7 @@ let package = Package(
 		.library(name: "TextFormation", targets: ["TextFormation"]),
 	],
 	dependencies: [
-		.package(url: "https://github.com/ChimeHQ/Rearrange", from: "2.1.0"),
+		.package(url: "https://github.com/johnrbent/Rearrange", from: "2.1.1"),
 	],
 	targets: [
 		.target(name: "TextFormation", dependencies: ["Rearrange"]),
